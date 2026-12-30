@@ -1,4 +1,4 @@
-<a href="https://muhammad-usman-jutt.vercel.app"><img src="images/banner.svg" alt="Muhammad Usman, backend and AI developer in Islamabad" width="100%"></a>
+<a href="https://muhammad-usman-jutt.vercel.app"><img src="images/banner.svg" alt="Muhammad Usman, backend and AI developer " width="100%"></a>
 
 I'm a Computer Science student at Air University with three internships, including backend work on government web apps at PITB. I'm open to internships and junior roles in backend, AI and data science.
 
