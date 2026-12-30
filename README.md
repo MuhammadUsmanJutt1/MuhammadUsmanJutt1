@@ -13,6 +13,7 @@ I'm a Computer Science student at Air University with three internships, includi
 <h3><a href="https://thaila-five.vercel.app">Thaila</a></h3>
 <p>Online bag shop with accounts, orders and an owner's page. Two people can't buy the same last bag.</p>
 <p><sub>Node.js, PostgreSQL, JavaScript</sub></p>
+<p><a href="https://github.com/MuhammadUsmanJutt1/thaila">Read the code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://bookplayground.vercel.app"><img src="images/bookplayground-home.webp" alt="BookPlayGround front page" width="100%"></a>
@@ -27,12 +28,14 @@ I'm a Computer Science student at Air University with three internships, includi
 <h3><a href="https://face-verification-usman.vercel.app">Face Verification</a></h3>
 <p>Tells if two photos show the same person. Photos never leave your device.</p>
 <p><sub>JavaScript, face-api, MediaPipe</sub></p>
+<p><a href="https://github.com/MuhammadUsmanJutt1/face-verification">Read the code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://hand-gestures-usman.vercel.app"><img src="images/hand-gestures.webp" alt="Hand Gestures front page" width="100%"></a>
 <h3><a href="https://hand-gestures-usman.vercel.app">Hand Gestures</a></h3>
 <p>Reads seven hand signs from the camera and learns new ones in seconds.</p>
 <p><sub>JavaScript, MediaPipe</sub></p>
+<p><a href="https://github.com/MuhammadUsmanJutt1/hand-gestures">Read the code</a></p>
 </td>
 </tr>
 <tr>
